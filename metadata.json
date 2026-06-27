@@ -1,0 +1,6 @@
+{
+  "name": "AI 면접 코칭 컨설턴트",
+  "description": "구직자와 대화하여 정보를 순차적으로 수집하고, 실무 중심의 고품질 맞춤형 모의 면접 질문 12개와 출제 의도를 완벽하게 설계해 주는 AI 취업 면접 코칭 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
